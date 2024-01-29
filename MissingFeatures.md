@@ -1,4 +1,4 @@
-#summary Features that are not in the application yet
+# Features that are not in the application yet
 
   * ~~import/export databases, tables, and rows~~
   * copy/move table to another database
